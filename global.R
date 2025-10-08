@@ -1,5 +1,6 @@
 library(rio)
 library(tidyverse)
+library(logger)
 teams <- import("CollegeFootballRankings2025.csv")
 model <- readRDS("CFB_reg.rds")
 

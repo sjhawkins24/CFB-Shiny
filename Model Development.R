@@ -60,7 +60,7 @@ for(i in 1:length(years)){
 
 data <- data %>%
   merge(lag_data)
-
+write.csv(data, "mergedTrainingData.csv")
 ranked_only <- data %>%
   filter(!is.na(AP_rank)) %>% 
   filter(win_loss != "Bye") %>%
